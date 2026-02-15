@@ -1,0 +1,255 @@
+/* Import design tokens from Meeting Page */
+@import url('./MeetingPage.css');
+
+.session-link-wrapper {
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-body);
+    padding: 24px;
+    overflow: hidden;
+}
+
+.session-link-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    padding: 48px 40px;
+    overflow: hidden;
+}
+
+.session-link-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+.session-link-bg-circle-1 {
+    width: 300px;
+    height: 300px;
+    background: var(--accent-sage);
+    top: -100px;
+    right: -80px;
+}
+
+.session-link-bg-circle-2 {
+    width: 200px;
+    height: 200px;
+    background: var(--accent-sage-dark);
+    bottom: -60px;
+    left: -40px;
+}
+
+.session-link-content {
+    position: relative;
+    z-index: 1;
+}
+
+.session-link-icon {
+    width: 72px;
+    height: 72px;
+    background: var(--accent-sage);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-primary);
+    margin: 0 auto 24px;
+}
+
+.session-link-title {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 0 0 12px 0;
+    color: var(--text-primary);
+    text-align: center;
+}
+
+.session-link-subtitle {
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin: 0 0 32px 0;
+    text-align: center;
+}
+
+.session-info-box {
+    background: var(--bg-surface);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+.session-info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.session-info-row:not(:last-child) {
+    border-bottom: 1px solid var(--border-light);
+}
+
+.session-info-label {
+    font-size: 13px;
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.session-info-value {
+    font-size: 14px;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.link-display-box {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.link-input {
+    flex: 1;
+    padding: 14px 16px;
+    border: 1.5px solid var(--border-light);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    color: var(--text-primary);
+    background: var(--bg-surface);
+    outline: none;
+    transition: all 0.2s;
+    font-family: var(--font-family);
+}
+
+.link-input:focus {
+    border-color: var(--accent-sage-dark);
+    box-shadow: 0 0 0 3px rgba(168, 184, 160, 0.15);
+}
+
+.copy-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    background: var(--accent-sage-deeper);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+    font-family: var(--font-family);
+}
+
+.copy-btn:hover {
+    background: var(--accent-sage-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.copy-btn:active {
+    transform: translateY(0);
+}
+
+.share-buttons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.share-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+    border: 1.5px solid var(--border-light);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: var(--bg-card);
+    font-family: var(--font-family);
+}
+
+.email-btn {
+    color: #4299e1;
+}
+
+.email-btn:hover {
+    background: #4299e1;
+    color: white;
+    border-color: #4299e1;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.whatsapp-btn {
+    color: #25d366;
+}
+
+.whatsapp-btn:hover {
+    background: #25d366;
+    color: white;
+    border-color: #25d366;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.session-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background: #fff5e6;
+    border-radius: var(--radius-md);
+    border-left: 4px solid #f6ad55;
+}
+
+.session-note svg {
+    flex-shrink: 0;
+    color: #f6ad55;
+    margin-top: 2px;
+}
+
+.session-note span {
+    font-size: 13px;
+    color: #744210;
+    line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+    .session-link-container {
+        padding: 32px 24px;
+    }
+
+    .session-link-title {
+        font-size: 24px;
+    }
+
+    .share-buttons {
+        flex-direction: column;
+    }
+
+    .link-display-box {
+        flex-direction: column;
+    }
+
+    .copy-btn {
+        justify-content: center;
+    }
+}

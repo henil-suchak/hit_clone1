@@ -1,0 +1,241 @@
+/* Import design tokens from Meeting Page */
+@import url('./MeetingPage.css');
+
+.customer-interview-wrapper {
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-body);
+    padding: 24px;
+    overflow: hidden;
+}
+
+.customer-interview-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    padding: 48px 40px;
+    overflow: hidden;
+}
+
+.customer-interview-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+.customer-interview-bg-circle-1 {
+    width: 300px;
+    height: 300px;
+    background: var(--accent-sage);
+    top: -100px;
+    right: -80px;
+}
+
+.customer-interview-bg-circle-2 {
+    width: 200px;
+    height: 200px;
+    background: var(--accent-sage-dark);
+    bottom: -60px;
+    left: -40px;
+}
+
+.customer-interview-content {
+    position: relative;
+    z-index: 1;
+}
+
+.customer-interview-icon {
+    width: 72px;
+    height: 72px;
+    background: var(--accent-sage);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-primary);
+    margin: 0 auto 24px;
+}
+
+.error-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--destructive);
+    border-radius: 18px;
+    color: white;
+}
+
+.customer-interview-title,
+.error-title {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 0 0 12px 0;
+    color: var(--text-primary);
+    text-align: center;
+}
+
+.customer-interview-subtitle,
+.error-message {
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin: 0 0 32px 0;
+    text-align: center;
+}
+
+.interview-info-box {
+    background: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.interview-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px 0;
+}
+
+.interview-info-item:not(:last-child) {
+    border-bottom: 1px solid var(--border-light);
+}
+
+.interview-info-item svg {
+    flex-shrink: 0;
+    color: var(--accent-sage-deeper);
+    margin-top: 2px;
+}
+
+.interview-info-item h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0 0 4px 0;
+}
+
+.interview-info-item p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.quick-tips {
+    background: #fff5e6;
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin-bottom: 24px;
+    border-left: 4px solid #f6ad55;
+}
+
+.tips-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #744210;
+    margin: 0 0 12px 0;
+}
+
+.tips-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tips-list li {
+    font-size: 14px;
+    color: #744210;
+    padding: 6px 0 6px 24px;
+    position: relative;
+}
+
+.tips-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #f6ad55;
+    font-weight: bold;
+}
+
+.start-interview-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 32px;
+    background: var(--accent-sage-deeper);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-bottom: 16px;
+    font-family: var(--font-family);
+}
+
+.start-interview-btn:hover {
+    background: var(--accent-sage-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.start-interview-btn:active {
+    transform: translateY(0);
+}
+
+.privacy-note {
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-align: center;
+    margin: 0;
+}
+
+.loading-spinner {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 16px;
+    border: 4px solid var(--border-light);
+    border-top-color: var(--accent-sage-deeper);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.loading-text {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+@media (max-width: 640px) {
+    .customer-interview-container {
+        padding: 32px 24px;
+    }
+
+    .customer-interview-title,
+    .error-title {
+        font-size: 24px;
+    }
+
+    .interview-info-item {
+        gap: 12px;
+    }
+}
